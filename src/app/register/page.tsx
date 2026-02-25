@@ -15,7 +15,7 @@ export default function RegisterPage() {
         email: '',
         password: '',
         confirmPassword: '',
-        role: 'customer', // 'customer' or 'vendor'
+        role: 'customer' as 'customer' | 'vendor',
     });
     const [showPassword, setShowPassword] = useState(false);
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);

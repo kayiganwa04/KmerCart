@@ -151,7 +151,7 @@ export default function VendorDashboardPage() {
                 <div className="mb-6 bg-blue-50 border border-blue-200 rounded-lg p-6">
                     <h2 className="text-2xl font-bold text-blue-900 mb-2">Welcome to KmerCart Vendor Portal!</h2>
                     <p className="text-blue-800 mb-4">
-                        Complete your vendor profile below to start selling on our platform. Once approved by our team, you'll be able to list products and manage orders.
+                        Complete your vendor profile below to start selling on our platform. Once approved by our team, you&apos;ll be able to list products and manage orders.
                     </p>
                     <div className="flex items-center gap-2 text-sm text-blue-700">
                         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
